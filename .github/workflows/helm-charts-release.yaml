@@ -21,7 +21,7 @@ jobs:
     steps:
       - name: Check if tag exists
         id: check_tag
-        uses: netcracker/qubership-workflow-hub/actions/tag-action@v2.2.0
+        uses: netcracker/qubership-workflow-hub/actions/tag-action@1.0.0
         with:
           tag-name: '${{ inputs.release }}'
           ref: ${{ github.ref }}
